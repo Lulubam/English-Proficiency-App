@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+nltk
+language-tool-python
+textstat
+sentence-transformers
+transformers
+torch
+huggingface_hub
+numpy
+
+

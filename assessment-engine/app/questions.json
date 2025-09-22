@@ -1,0 +1,164 @@
+[
+    {
+        "id": "w1",
+        "type": "writing",
+        "prompt": "Describe your daily routine in detail, including at least one morning, afternoon, and evening activity.",
+        "level": "beginner",
+        "model_answer": "I wake up at 7 am and brush my teeth. In the morning, I usually have breakfast and go to school. In the afternoon, I do my homework and sometimes play outside. In the evening, I have dinner with my family and watch TV before bed.",
+        "criteria": {
+            "min_words": 60,
+            "max_words": 150,
+            "weights": { "grammar": 30, "content": 40, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "r1",
+        "type": "reading",
+        "passage": "Marie Curie was a scientist who discovered two new elements, polonium and radium. She was the first woman to win a Nobel Prize, and the only person to win in two different sciences: physics and chemistry. Her research on radioactivity paved the way for many scientific advances.",
+        "prompt": "In your own words, explain who Marie Curie was and why she is important.",
+        "level": "intermediate",
+        "model_answer": "Marie Curie was a famous scientist who discovered polonium and radium. She won Nobel Prizes in both physics and chemistry for her work on radioactivity, which greatly advanced science.",
+        "criteria": {
+            "min_words": 50,
+            "max_words": 120,
+            "weights": { "grammar": 20, "content": 50, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "w2",
+        "type": "writing",
+        "prompt": "Discuss both the advantages and disadvantages of social media in modern life.",
+        "level": "advanced",
+        "model_answer": "Social media connects people globally, allows instant sharing of information, and can promote businesses. However, it can also spread misinformation, cause privacy issues, and contribute to addiction or mental health problems. Balancing its use is important.",
+        "criteria": {
+            "min_words": 120,
+            "max_words": 250,
+            "weights": { "grammar": 25, "content": 45, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "w3",
+        "type": "writing",
+        "prompt": "Write a short paragraph about your favorite food and explain why you like it.",
+        "level": "beginner",
+        "model_answer": "My favorite food is pizza. I like it because it has cheese, tomato, and many toppings. I often eat pizza with my family on weekends, and it makes me happy.",
+        "criteria": {
+            "min_words": 40,
+            "max_words": 100,
+            "weights": { "grammar": 30, "content": 40, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "r2",
+        "type": "reading",
+        "passage": "The Wright brothers, Orville and Wilbur, are famous for inventing the first successful airplane. In 1903, they made their first flight in North Carolina. Their invention changed the way people travel around the world.",
+        "prompt": "Summarize the achievement of the Wright brothers in your own words.",
+        "level": "beginner",
+        "model_answer": "The Wright brothers built the first airplane and flew it in 1903, which changed transportation forever.",
+        "criteria": {
+            "min_words": 40,
+            "max_words": 90,
+            "weights": { "grammar": 25, "content": 45, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "w4",
+        "type": "writing",
+        "prompt": "Some people prefer to live in cities, while others like the countryside. Write about the advantages of each and explain which you prefer.",
+        "level": "intermediate",
+        "model_answer": "Cities offer more jobs, entertainment, and services. Countryside life is peaceful, with fresh air and nature. I prefer the countryside because it is less stressful and healthier.",
+        "criteria": {
+            "min_words": 80,
+            "max_words": 180,
+            "weights": { "grammar": 25, "content": 45, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "r3",
+        "type": "reading",
+        "passage": "The Great Fire of London happened in 1666. It started in a bakery and spread quickly because the houses were made of wood. The fire destroyed many buildings, but only a few people died.",
+        "prompt": "What caused the Great Fire of London and what were its effects?",
+        "level": "intermediate",
+        "model_answer": "The fire started in a bakery and spread because the houses were wooden. It destroyed many buildings but caused few deaths.",
+        "criteria": {
+            "min_words": 50,
+            "max_words": 120,
+            "weights": { "grammar": 20, "content": 50, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "w5",
+        "type": "writing",
+        "prompt": "Do you agree or disagree with the statement: 'Technology has made life better.' Give reasons for your opinion.",
+        "level": "intermediate",
+        "model_answer": "I agree that technology has made life better because it helps people communicate, travel, and work more easily. However, it can also cause problems like less face-to-face communication.",
+        "criteria": {
+            "min_words": 100,
+            "max_words": 200,
+            "weights": { "grammar": 25, "content": 45, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "r4",
+        "type": "reading",
+        "passage": "Mount Everest is the highest mountain in the world. Many climbers try to reach the top each year. The climb is very dangerous because of the cold, wind, and lack of oxygen.",
+        "prompt": "Why is climbing Mount Everest dangerous?",
+        "level": "beginner",
+        "model_answer": "It is dangerous because it is very cold, windy, and has little oxygen.",
+        "criteria": {
+            "min_words": 30,
+            "max_words": 80,
+            "weights": { "grammar": 20, "content": 50, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "w6",
+        "type": "writing",
+        "prompt": "Write about a time when you overcame a challenge. What happened, and what did you learn?",
+        "level": "advanced",
+        "model_answer": "When I moved to a new city, I felt lonely and anxious. I joined a sports club and made new friends, which helped me adapt. I learned that being open and persistent helps overcome difficulties.",
+        "criteria": {
+            "min_words": 120,
+            "max_words": 250,
+            "weights": { "grammar": 25, "content": 45, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "r5",
+        "type": "reading",
+        "passage": "The Internet has become an important part of daily life. People use it for communication, shopping, learning, and entertainment. While it is very useful, some people worry about online safety and privacy.",
+        "prompt": "What are two uses of the Internet mentioned in the text, and one concern?",
+        "level": "intermediate",
+        "model_answer": "The Internet is used for communication and shopping, but people worry about safety and privacy.",
+        "criteria": {
+            "min_words": 40,
+            "max_words": 90,
+            "weights": { "grammar": 20, "content": 50, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "w7",
+        "type": "writing",
+        "prompt": "Some people believe space exploration is a waste of money, while others think it is important. Write an essay discussing both views and give your opinion.",
+        "level": "advanced",
+        "model_answer": "Space exploration helps science and technology progress, and inspires new generations. However, it is very expensive, and some argue money should go to solving problems on Earth. I believe space exploration is important, but it should not take priority over urgent needs on Earth.",
+        "criteria": {
+            "min_words": 150,
+            "max_words": 300,
+            "weights": { "grammar": 25, "content": 45, "vocabulary": 20, "readability": 10 }
+        }
+    },
+    {
+        "id": "r6",
+        "type": "reading",
+        "passage": "Rosa Parks is remembered as a key figure in the American civil rights movement. In 1955, she refused to give up her seat on a bus to a white passenger. Her action led to the Montgomery Bus Boycott, which became an important event in the fight against racial segregation.",
+        "prompt": "What did Rosa Parks do, and why was it important?",
+        "level": "intermediate",
+        "model_answer": "She refused to give up her seat on a bus in 1955. This started the Montgomery Bus Boycott, an important step in ending racial segregation.",
+        "criteria": {
+            "min_words": 50,
+            "max_words": 120,
+            "weights": { "grammar": 20, "content": 50, "vocabulary": 20, "readability": 10 }
+        }
+    }
+]

@@ -1,0 +1,58 @@
+version: '3.8'
+
+services:
+  administration-database:
+    image: postgres:15
+    container_name: administration-database
+    restart: always
+    environment:
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: mypass
+      POSTGRES_DB: authdb
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./aggregator/init_db.sql:/docker-entrypoint-initdb.d/init_db.sql
+    ports:
+      - "7000:5432"
+
+  aggregator:
+    build: ./aggregator
+    container_name: aggregator
+    depends_on:
+      - administration-database
+    ports:
+      - "8000:8000"
+    environment:
+      DB_HOST: administration-database
+      DB_PORT: 5432
+      DB_USER: myuser
+      DB_PASSWORD: mypass
+      DB_NAME: authdb
+
+  
+  gpt-adapter:
+    build: ./gpt-adapter
+    container_name: gpt-adapter
+    ports:
+      - "9000:9000"
+    environment:
+      OPENROUTER_API_KEY: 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  #openrouterai key
+    
+  assessment-engine:
+    build: ./assessment-engine
+    ports:
+      - "6001:8000"
+    volumes:
+      - ./assessment-engine/app/questions.json:/app/app/questions.json
+
+  learning-pathway-generator:
+    build: ./learning-pathway-generator
+    environment:
+      OPENROUTER_API_KEY: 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
+      OPENROUTER_MODEL: mistralai/mistral-7b-instruct
+    ports: ["6000:8000"]
+
+
+volumes:
+  pgdata: {}
+

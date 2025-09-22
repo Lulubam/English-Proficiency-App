@@ -1,0 +1,44 @@
+
+#STEP 1: Remove all cached builds
+docker builder prune -af
+
+#STEP 2: build and start application
+docker-compose up --build 
+ 
+#STEP 3: Once finished Stop and remove everything
+docker-compose down -v
+
+#EXTRA COMMANDS
+#start application 
+docker-compose up assessment-engine 
+
+# Rebuild with no cache
+docker-compose build --no-cache
+
+# Stop and remove everything
+docker-compose down -v
+
+
+# Start fresh
+docker-compose up
+
+# Test the facilitator website
+http://192.168.1.222:3000/
+
+#swagger Endpoint for login/registor (aggregator)
+http://localhost:8000/docs#/
+
+
+#swagger Endpoint for chat 
+http://localhost:9000/docs#/
+
+# Check frontend logs
+docker-compose logs frontend
+
+# Check backend logs
+docker-compose logs 
+
+#for all
+docker-compose logs -f
+
+docker-compose restart
